@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { stripHtml, splitMore, truncateChars, excerpt, decodeEntities } from '../src/lib/excerpt';
+import { stripHtml, splitMore, truncateChars, excerpt, decodeEntities, metaDescription } from '../src/lib/excerpt';
 
 describe('stripHtml', () => {
   it('removes tags and collapses whitespace', () => {
@@ -48,5 +48,16 @@ describe('excerpt', () => {
     const r = excerpt('<p>Hello <strong>world</strong></p><!-- more --><p>hidden</p>', 100);
     expect(r.text).toBe('Hello world');
     expect(r.truncated).toBe(false);
+  });
+});
+
+describe('metaDescription', () => {
+  it('keeps a short quote whole, without markdown', () => {
+    expect(metaDescription('Speak **BOLD** or shut up!')).toBe('Speak BOLD or shut up!');
+  });
+  it('cuts long quotes to ≤159 chars + one …', () => {
+    const d = metaDescription('word '.repeat(60));
+    expect(d.endsWith('…')).toBe(true);
+    expect(d.length).toBeLessThanOrEqual(160);
   });
 });

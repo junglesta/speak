@@ -9,6 +9,14 @@ _Nothing yet._
 
 ---
 
+## 3.11.0 — 2026-12-03
+
+### Changed
+- **Single quote pages: per-post meta/OG/Twitter description.** Each page now uses its own quote as the description (Markdown/HTML stripped, ≤159 chars, plus a single `…` if cut) instead of the site-wide blurb. Done by `metaDescription()` in `src/lib/excerpt.ts`. 146 of 614 quotes are long enough to get cut.
+- **Single quote pages: author in the title.** `<title>`, `og:title` and `twitter:title` are now `jungle speaks about <title> — <author>`, so a share card shows the whole quote and who said it. Home and category pages are unchanged.
+
+---
+
 ## 3.10.3 — 2026-12-03
 
 ### Changed

@@ -6,6 +6,7 @@ import ShareThis from "../components/ShareThis.astro";
 import CategoryBadge from "../components/CategoryBadge.astro";
 import LinksToggle from "../components/scripts/LinksToggle.astro";
 import { primaryCategory } from "../lib/categories";
+import { metaDescription } from "../lib/excerpt";
 import type { Post } from "../lib/posts";
 import { postSlug, postDate, postCategories } from "../lib/posts";
 
@@ -27,6 +28,8 @@ const dateStr = date.toLocaleDateString("en-US", {
 
 <BaseLayout
   title={post.data.title}
+  description={metaDescription(post.body ?? "")}
+  author={post.data.author}
   isSingle
   categories={cats}
   slug={slug}

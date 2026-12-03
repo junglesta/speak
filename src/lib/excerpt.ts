@@ -48,3 +48,13 @@ export function truncateChars(
 export function excerpt(rawBody: string, maxChars: number) {
 	return truncateChars(stripHtml(splitMore(rawBody)), maxChars);
 }
+
+/** Per-post meta/OG description: the quote as plain text, ≤159 chars + "…" if cut. */
+export function metaDescription(rawBody: string): string {
+	const text = stripHtml(
+		splitMore(rawBody)
+			.replace(/^[#>]+\s*/gm, "") // heading / blockquote markers
+			.replace(/\*+/g, ""), // **bold** / *italic*
+	);
+	return truncateChars(text, 159).text;
+}

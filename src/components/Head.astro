@@ -5,17 +5,18 @@ import Favicons from "./Favicons.astro";
 type Props = {
 	title?: string;
 	description?: string;
+	author?: string;
 	shareImage?: string;
 	canonical?: string;
 };
 
-const { title, description, shareImage, canonical } = Astro.props;
+const { title, description, author, shareImage, canonical } = Astro.props;
 
 const pageTitle = title
-	? `jungle speaks about ${title.toLowerCase()}`
+	? `jungle speaks about ${title.toLowerCase()}${author ? ` — ${author}` : ""}`
 	: "Jungle Speaks";
 
-const desc = description ?? SITE.description;
+const desc = (description ?? SITE.description).replace(/\s+/g, " ");
 
 const canonicalUrl =
 	canonical ?? new URL(Astro.url.pathname, SITE.url).toString();
@@ -30,7 +31,7 @@ const ogImage = new URL(
 <meta http-equiv="X-UA-Compatible" content="IE=edge" />
 <title>{pageTitle}</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta name="description" content={desc.replace(/\s+/g, ' ')} />
+<meta name="description" content={desc} />
 <meta name="keywords" content={SITE.keywords.join(', ')} />
 <meta name="msapplication-tap-highlight" content="no" />
 <link rel="canonical" href={canonicalUrl} />
