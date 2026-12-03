@@ -2,7 +2,7 @@
 layout: post
 title: 'carrots for donkeys'
 categories: english serious catchphrases
-author: 'J.Krishnamurti​'
+author: 'J.Krishnamurti'
 goto: 'https://jkrishnamurti.org/'
 go: 'study'
 gocheck:

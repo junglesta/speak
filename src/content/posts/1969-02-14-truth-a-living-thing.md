@@ -2,7 +2,7 @@
 layout: post
 title: 'truth a living thing'
 categories: english serious catchphrases
-author: 'J.Krishnamurti​'
+author: 'J.Krishnamurti'
 goto: 'https://jkrishnamurti.org/'
 go: 'check it out'
 gocheck:

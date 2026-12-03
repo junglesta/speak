@@ -30,7 +30,6 @@ A remote MCP server on the same Cloudflare Worker (Agents SDK, `/mcp` route via 
 
 ## Small fixes
 
-- **Zero-width spaces in author names**: 19 post files contain U+200B (e.g. `J.Krishnamurti​`), which leaks into search results, the RSS feed and `llms.txt`. Strip them from the frontmatter.
 - **Malformed link in *negging***: `define.php?term=Negging/?term=Sarging` looks like two Urban Dictionary URLs pasted together.
 - **Deploy retry on transient Cloudflare errors**: the 3.9.1 run went red on a `504` from `GET /workers/subdomain` *after* the upload had succeeded. Consider a retry around `wrangler deploy` in `.github/workflows/deploy.yml`.
 

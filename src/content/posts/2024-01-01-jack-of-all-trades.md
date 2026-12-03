@@ -2,7 +2,7 @@
 layout: post
 title: 'jack of all trades'
 categories: english serious catchphrase statement
-author: 'Rokma​'
+author: 'Rokma'
 goto: 'https://rokma.rocks'
 go: 'read'
 gocheck:

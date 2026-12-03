@@ -9,6 +9,14 @@ _Nothing yet._
 
 ---
 
+## 3.11.3 — 2026-12-03
+
+### Fixed
+- **Zero-width spaces removed** from 19 `author:` lines (e.g. `J.Krishnamurti`) and one stray BOM in the *problem fix itself* body. They had leaked into titles, search, RSS and `llms.txt`. Dropped from ROADMAP.
+- **Pronoun "i" → "I"** in 9 quotes, 12 instances (*apology never received*, *what i know*, *i was here*, *many me*, *nowist*, *rip-off communities*, *reasons to go*, *rubbish thinking*, *mono-language*). "i.e." left as is, and frontmatter (titles/slugs) is untouched.
+
+---
+
 ## 3.11.2 — 2026-12-03
 
 ### Changed

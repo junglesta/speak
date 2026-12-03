@@ -2,7 +2,7 @@
 layout: post
 title: 'sit and bleed'
 categories: english serious geek catchphrase
-author: 'Ernest Hemingway​'
+author: 'Ernest Hemingway'
 goto: 'https://en.wikipedia.org/wiki/Ernest_Hemingway'
 go: 'read'
 gocheck:

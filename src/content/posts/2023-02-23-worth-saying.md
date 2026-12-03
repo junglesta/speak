@@ -2,7 +2,7 @@
 layout: post
 title: "worth saying"
 categories: english serious
-author: "Gilles Deleuze​"
+author: "Gilles Deleuze"
 goto: "https://en.wikipedia.org/wiki/Gilles_Deleuze"
 go: "read"
 gocheck:

@@ -2,7 +2,7 @@
 layout: post
 title: 'lack of friendship'
 categories: english statement serious
-author: 'Friedrich Nietzsche​​​'
+author: 'Friedrich Nietzsche'
 goto: 'https://en.wikipedia.org/wiki/Friedrich_Nietzsche'
 ---
 

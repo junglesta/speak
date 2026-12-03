@@ -2,7 +2,7 @@
 layout: post
 title: 'Purpose of art'
 categories: english statement serious
-author: 'Glenn Gould​'
+author: 'Glenn Gould'
 goto: 'https://en.wikipedia.org/wiki/Glenn_Gould'
 ---
 

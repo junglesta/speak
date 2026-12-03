@@ -8,4 +8,4 @@ go: 'read'
 gocheck:
 ---
 
-Ok, i am accepting the apology i will never receive!
+Ok, I am accepting the apology I will never receive!

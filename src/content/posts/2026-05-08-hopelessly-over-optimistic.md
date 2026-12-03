@@ -2,7 +2,7 @@
 layout: post
 title: 'hopelessly over-optimistic'
 categories: english serious geek
-author: 'Stephen Thomas, E.Prof. of Energy Policy, University of Greenwich, UK​'
+author: 'Stephen Thomas, E.Prof. of Energy Policy, University of Greenwich, UK'
 goto: 'https://www.thinkchina.sg/technology/big-read-nuclear-power-plants-energy-security-or-wartime-risk'
 go: 'read'
 gocheck:

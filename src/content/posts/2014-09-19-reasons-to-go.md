@@ -9,7 +9,7 @@ goto: https://www.ted.com/talks/taiye_selasi_don_t_ask_where_i_m_from_ask_where_
 ---
 Ask where I come from?
 
-I dont really know what you want to know, wanna know last place i've been?
+I dont really know what you want to know, wanna know last place I've been?
 
 Went to Oz and they wont let me ride a bicycle with no helmet. Too dangerous... kangaroo crossing.
 

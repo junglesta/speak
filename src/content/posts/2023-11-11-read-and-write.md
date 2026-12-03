@@ -2,7 +2,7 @@
 layout: post
 title: 'read and write'
 categories: english statement serious
-author: 'Ray Bradbury​​'
+author: 'Ray Bradbury'
 goto: 'https://en.wikipedia.org/wiki/Ray_Bradbury'
 ---
 

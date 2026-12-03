@@ -7,4 +7,4 @@ goto:
 go:
 gocheck:  
 ---
-What i know is wrong.
+What I know is wrong.
