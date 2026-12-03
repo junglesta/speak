@@ -9,6 +9,14 @@ _Nothing yet._
 
 ---
 
+## 3.11.2 — 2026-12-03
+
+### Changed
+- **Post grid closes with a diagonal slash.** A green-to-black edge now ends the post grid on home and category pages, mirroring the top black-to-green one but sloping the other way (`::after` on `.home`/`.archive` in `PostList.astro`). The grid gets matching bottom padding, so the last cards don't touch the slash.
+- **Home shows 27 newest quotes** (was 25).
+
+---
+
 ## 3.11.1 — 2026-12-03
 
 ### Fixed

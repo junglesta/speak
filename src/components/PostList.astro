@@ -36,20 +36,30 @@ const wrapperClass = variant === "archive" ? `archive ${slug ?? ""}` : "home";
     border-inline-end: 100vw solid transparent;
   }
 
+  /* Mirrored slash closing the grid: green-to-black, inclined the other way */
+  .home::after,
+  .archive::after {
+    content: '';
+    display: block;
+    border-block-start: 1px solid transparent;
+    border-block-end: 40px solid var(--dark_color);
+    border-inline-end: 100vw solid transparent;
+  }
+
   .posts {
     display: grid;
     gap: 2rem 1rem;
     grid-template-columns: 1fr;
     inline-size: 100%;
     margin-inline: auto;
-    padding: var(--spaceV) var(--spaceH) 0;
+    padding: var(--spaceV) var(--spaceH);
   }
 
   @media (min-width: 32rem) {
     .posts {
       grid-template-columns: repeat(2, 1fr);
       gap: 2.5rem 1.5rem;
-      padding: calc(var(--spaceV) * 1.2) var(--spaceH) 0;
+      padding: calc(var(--spaceV) * 1.2) var(--spaceH);
     }
   }
 
