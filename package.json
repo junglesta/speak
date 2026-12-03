@@ -1,6 +1,6 @@
 {
   "name": "speak",
-  "version": "3.10.1",
+  "version": "3.10.2",
   "description": "Jungle Speaks — a volcano of vocabularising.",
   "type": "module",
   "packageManager": "pnpm@11.1.1",
@@ -30,17 +30,17 @@
     "test": "astro check && vitest run && node tests/parity.mjs"
   },
   "dependencies": {
-    "@astrojs/rss": "^4.0.19",
-    "@astrojs/sitemap": "^3.7.4",
-    "astro": "^7.3.8",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.7",
+    "astro": "^7.4.14",
     "yaml": "^2.9.1"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.10",
-    "@biomejs/biome": "^2.5.15",
-    "pagefind": "^1.5.2",
+    "@astrojs/check": "^0.9.12",
+    "@biomejs/biome": "^2.6.9",
+    "pagefind": "^1.6.0",
     "typescript": "^6.0.3",
-    "vitest": "^4.1.11",
-    "wrangler": "^4.149.0"
+    "vitest": "^5.1.2",
+    "wrangler": "^4.170.0"
   }
 }

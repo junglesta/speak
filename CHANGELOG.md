@@ -9,6 +9,13 @@ _Nothing yet._
 
 ---
 
+## 3.10.2 — 2026-12-03
+
+### Changed
+- **Deps (security + latest)**: `astro` 7.3.8 → 7.4.14, `@astrojs/rss` → 4.0.20, `@astrojs/sitemap` → 3.7.7, `@astrojs/check` → 0.9.12, `wrangler` 4.149.0 → 4.170.0, `pagefind` → 1.6.0, `@biomejs/biome` → 2.6.9 (config migrated: `recommended: true` → `preset: "recommended"`; `*.md` excluded because 2.6's new Markdown formatter breaks post frontmatter), **`vitest` 4 → 5.1.2** (major, no test changes needed). Transitive: `undici` 8.14.0, `zod` 4.6.7, `fast-uri` 3.1.9, `fast-xml-parser` 5.12.1, `@vitest/mocker` 5.1.2. New pnpm override `ws` ≥ 8.23.0 (wrangler → miniflare). Clears all 28 `pnpm audit` findings. TypeScript stays on 6.0.3: `@astrojs/check`/Volar don't support TS 7 yet. Build, astro check, vitest 19✓ and parity smoke all green.
+
+---
+
 ## 3.10.1 — 2026-10-12
 
 ### Changed
