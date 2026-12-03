@@ -53,7 +53,7 @@ const bodyClasses = [
 <!doctype html>
 <html lang="en" prefix="og: http://ogp.me/ns#">
   <head>
-    <Head title={title} description={description} author={author} shareImage={shareImage} />
+    <Head title={isSingle ? undefined : title} description={description} author={author} shareImage={shareImage} />
     <slot name="head" />
   </head>
 

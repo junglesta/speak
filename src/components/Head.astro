@@ -12,9 +12,12 @@ type Props = {
 
 const { title, description, author, shareImage, canonical } = Astro.props;
 
-const pageTitle = title
-	? `jungle speaks about ${title.toLowerCase()}${author ? ` — ${author}` : ""}`
-	: "Jungle Speaks";
+// Single quotes pass only the author: post titles are search paraphrases, not for meta.
+const pageTitle = author
+	? `jungle speaks about ${author}`
+	: title
+		? `jungle speaks about ${title.toLowerCase()}`
+		: "Jungle Speaks";
 
 const desc = (description ?? SITE.description).replace(/\s+/g, " ");
 

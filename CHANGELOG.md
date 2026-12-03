@@ -9,6 +9,13 @@ _Nothing yet._
 
 ---
 
+## 3.11.1 — 2026-12-03
+
+### Fixed
+- **Single quote meta title is now the author only:** `jungle speaks about <author>` for `<title>`, `og:title` and `twitter:title`. The post title is a search-only paraphrase, so it's left out. The 9 quotes without an author get plain `Jungle Speaks`. Home and category titles are unchanged.
+
+---
+
 ## 3.11.0 — 2026-12-03
 
 ### Changed
