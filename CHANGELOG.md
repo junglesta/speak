@@ -9,6 +9,17 @@ _Nothing yet._
 
 ---
 
+## 3.10.3 — 2026-12-03
+
+### Changed
+- **CI (deploy.yml)**: bumped `actions/checkout` v4 → v7.0.1, `actions/setup-node` v4 → v7.2.0, `pnpm/action-setup` v4 → v6.1.1, all native Node 24, which clears the Node 20 deprecation warning. Dropped the `FORCE_JAVASCRIPT_ACTIONS_TO_NODE24` workaround.
+- **CI hardening**: actions pinned to full commit SHAs, so a hijacked tag can't swap in different code (2026 tag-redirect attacks). Runner pinned to `ubuntu-26.04` instead of the floating `ubuntu-latest`. Checkout runs with `persist-credentials: false`, and the job has a 15-minute timeout.
+
+### Added
+- **`.github/dependabot.yml`**: monthly, grouped bumps for GitHub Actions only, which keeps the SHA pins current. npm stays manual.
+
+---
+
 ## 3.10.2 — 2026-12-03
 
 ### Changed

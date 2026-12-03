@@ -15,21 +15,23 @@ concurrency:
 permissions:
   contents: read
 
-# Run the bundled JS actions (checkout, setup-node, pnpm) on Node 24 now,
-# ahead of GitHub forcing it in June 2026 — silences the Node 20 deprecation notice.
-env:
-  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
-
 jobs:
   deploy:
-    runs-on: ubuntu-latest
+    # Pinned image, not the floating `ubuntu-latest` (which jumped 24.04 → 26.04 in Nov 2026).
+    # GitHub rebuilds it weekly with OS security patches.
+    runs-on: ubuntu-26.04
+    timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      # Actions pinned to full commit SHAs (tag in the comment): a moved or hijacked
+      # tag can't swap in different code. Dependabot (.github/dependabot.yml) bumps them.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
 
       # pnpm version comes from package.json "packageManager"
-      - uses: pnpm/action-setup@v4
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 24
           cache: pnpm

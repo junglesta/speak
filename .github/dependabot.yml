@@ -1,0 +1,11 @@
+# GitHub Actions only: keeps the SHA-pinned actions in deploy.yml current.
+# npm deps are handled by hand (see preflight: parallel npm PRs conflict on the lockfile).
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns: ["*"]
